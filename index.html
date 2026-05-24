@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест игра</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="screen active" id="start-screen">
+            <h1>Тест игра</h1>
+            <p>Давай сыграем в игру в виде теста и проверим твои знания</p>
+            <button id="start-btn">Начнем</button>
+        </div>
+
+        <div class="screen" id="quiz-screen">
+            <div class="quiz-header">
+                <h2 id="question-text">Вопрос здесь</h2>
+                <div class="quiz-info">
+                    <p>
+                        Вопрос <span id="current-question">1</span> из <span id="total-questions">5</span>
+                    </p>
+                    <p>Счёт: <span id="score">0</span></p>
+                </div>
+            </div>
+
+            <div id="answers-container" class="answer-container">
+            
+            </div>
+            <div class="progress-bar">
+                <div id="progress" class="progress"></div>
+            </div>
+        </div>
+
+        <div id="result-screen" class="screen">
+            <h1>Результат теста</h1>
+            <div class="result-info">
+                <p>Твой результат <span id="final-score">0</span> из <span id="max-score">5</span></p>
+                <div id="result-message">Хорошая работа!</div>
+            </div>
+            <button id="restart-btn">Попробуй снова</button>
+
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
